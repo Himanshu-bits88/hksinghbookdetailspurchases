@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=3a88db65-f766-4123-b109-a31ec92cb99d
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HK.singh coding and programming book - PURCHASE</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin: 20px; background-color: #f9f9f9; }
+            .container { 
+    max-width: 600px; 
+    margin: auto; 
+    background: #ffa500;
+    color: #030005; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0, 4, 4, 4.9);
+}
+        h1 { color: #333; }
+        .team, .payment { margin: 20px 0; padding: 15px; border-bottom: 1px solid #eee; }
+        .qr-placeholder { width: 200px; height: 200px; background: #ddd; margin: 15px auto; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+        .note { color: red; font-weight: bold; }
+        .section { display: none; }
+        .section.active { display: block; }
+       .navbar button { background:none; border:none; color:white; margin:0 12px; font-weight:bold; cursor:pointer; font-size:16px; padding:5px 10px; }
+        .navbar button.active { background: rgba(255,255,255,0.3); border-radius:4px; }
+    </style>
+<meta name="google-site-verification" content="89amPZ4MvORDDp8i_Fuooeg1cJqrxQjewy-EfDo_uWc" /></head>
+<body style="background:#f5f7fa;/* Light background for better contrast */">
+<!-- Navbar -->
+<div style="background:#4f46e5; padding:15px 0; text-align:center; position:sticky; top:0; z-index:100;">
+    <button class="navbar-button active" onclick="showSection('home')">🏛️Home</button>
+    <button class="navbar-button" onclick="showSection('purchase')">📚Purchase</button>
+    <button class="navbar-button" onclick="showSection('content')">📖Content</button>
+    <button class="navbar-button" onclick="showSection('gallery')">🖼️Gallery</button>
+    <button class="navbar-button" onclick="showSection('contact')">📞Contact</button>
+</div>
+
+<div class="container">
+    <!-- Home Section -->
+    <div id="home" class="section active">
+        <h1>🏛️HK.Singh Coding And Programming Book:-</h1>
+        <img src="book cover.jpeg" alt="Book Cover" style="width:200px; height:auto; margin:15px auto; display:block; border:1px solid #ddd; border-radius:8px;">
+        <p style="font-size:18px; margin-top:15px;">
+            Welcome! This is the official page for HK Singh's coding and programming book. Here you can learn about the book, its content, gallery and contact information and also purchase the book directly from this page.
+        </p>
+        <p>
+            AUTHOR BIOGRAPHY:-
+            Himanshu Kumar ek writer aur author hain. Unki book “1st semester coding book” publish ho chukka Hai. 
+            Ye book unki personaljo programming aur life experiences par-based Hai. Unhei coding or programming Karna pasanda Hai. 
+             Unki book me unhone apne coding ke experiences aur tips share kiye hain, jo beginners ke liye bahut helpful ho sakte hain.
+        </p>
+        <p style="margin-top:20px;">
+        </p>
+    </div>
+
+    <!-- Purchase Section -->
+    <div id="purchase" class="section">
+  <h2>📚PURCHASE</h2>
+  <p style="color:red;">Anyone who wants the book should first make the payment...</p>
+   <strong>Price: ₹499 only</strong> - Lifetime access with free updates
+  <p style="margin-top:15px; color:#666;">Payment ke baad
+  <p><strong>UPI ID:</strong> HimanshuKumar104@iob</p>
+  <p><strong>PAYMENT AMOUNT:</strong> RS=499</p>
+  
+  <img src="qr.png.jpeg" alt="QR Code" style="width:250px;">
+  
+  <!-- Ye Click Here button add kar -->
+  <br><br>
+  <a href="upi://pay?pa=HimanshuKumar104@iob&pn=HK Singh&am=499&cu=INR" target="_blank">
+    <button style="padding:12px 30px; background:#28a745; color:white; border:none; border-radius:5px; font-size:18px; cursor:pointer;">
+      Click Here to Pay ₹499
+    </button>
+    <div class="form-section">
+    <h3>📝 Enter Details After Payment</h3>
+    
+    <form id="orderForm">
+        <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="custName" required placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+            <label>WhatsApp Number *</label>
+            <input type="tel" id="custPhone" required placeholder="10 digit mobile number" pattern="[0-9]{10}" maxlength="10">
+        </div>
+
+        <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" id="custEmail" required placeholder="your@email.com">
+        </div>
+
+        <div class="form-group">
+            <label>UPI Transaction ID</label>
+            <input type="text" id="txnId" placeholder="Enter transaction ID from payment app">
+        </div>
+
+        <button type="submit" class="submit-btn" style="background:red; color:black; padding:20px; font-size:18px; font-weight:bold;">CLICK TO SUBMIT </button>
+    </form>
+</div>
+  </a>
+</div>
+
+  <!-- Book Content -->
+<div id="content" class="section">
+    <h2>📖Book Content - C Programming by H.K SINGH</h2>
+    <p><strong>Total 78 Pages | BCA Level</strong></p>
+    
+    <ol style="text-align:left; display:inline-block; margin-top:20px; font-size:16px; line-height:1.8;">
+        <li>Structures of 'C' programming Language <span style="float:right;"></span></li>
+        <li>Elements of C Programming <span style="float:right;"></span></li>
+        <li>Operators and types <span style="float:right;"></span></li>
+        <li>Odd and Even coding <span style="float:right;"></span></li>
+        <li>Array (one dimensional & two dimensional coding) <span style="float:right;"></span></li>
+        
+    </ol>
+    
+    <p style="margin-top:20px; color:#4f46e5; font-weight:bold;">
+        Price: ₹499 | Payment ke baad full PDF WhatsApp par
+    </p>
+</div>
+<!-- Gallery Section -->
+
+<div id="gallery" class="section">
+    <h2>📷AUTHOR GALLERY</h2>
+    <img src="R.jpeg" alt="Author Image" style="width:200px; height:auto; margin:15px auto; display:block; border:1px solid #ddd; border-radius:8px;">
+    <img src="AM.jpeg" alt="Author Image" style="width:200px; height:auto; margin:15px auto; display:block; border:1px solid #ddd; border-radius:8px;">
+    <A href="https://www.amazon.in/1st-semester-coding-book-bca-ebook/dp/B0DXB8PM8B/ref=sr_1_1?crid=BNKCX9NL43KV&dib=eyJ2IjoiMSJ9.uiLPrjjsxGCAC7KxqEX_LtcXiTH23DZmYohgDRWQ6wHyOp5F2yur7fNOQuiW1xlx6KkFdl0NEnGkHo3dTaW7yPqW_nJ3SG99vgYueNEUz1I.U8aigZUv-f9EjTTz_JvxWB3ugsQmKzQtsnjx1fB1PlE&dib_tag=se&keywords=HK+SINGH&qid=1782189802&sprefix=hk+singh%2Caps%2C562&sr=8-1" target="_blank" style="text-decoration:none; color:#4f46e5; font-weight:bold;">Click here to Amazon.in </A>
+    <img src="P.jpeg" alt="Author Image" style="width:200px; height:auto; margin:15px auto; display:block; border:1px solid #ddd; border-radius:8px;">
+
+</div>
+    <!-- Contact Section -->
+    <div id="contact" class="section">
+        <h3>📱Contact Me</h3>
+        <A href="https://sites.google.com/view/hksinghcoding-programmingbook/home/purchase" target="_blank" style="text-decoration:none; color:#4f46e5; font-weight:bold;">Click here to second website</A>
+        <p><strong>WhatsApp:</strong> +91 8863943615</p>
+        <p><strong>Email:</strong> hk955539@gmail.com</p>
+        <p><strong>Instagram:</strong> royal_himanshu_kumar_1013</p>
+        <p style="margin-top:15px; color:#666;">PDF 24 hours me bhej di jayegi</p>
+    </div>
+</div>
+<script>
+function showSection(sectionId) {
+    document.querySelectorAll('.section').forEach(sec => {
+        sec.classList.remove('active');
+    });
+    document.querySelectorAll('.navbar button').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    document.getElementById(sectionId).classList.add('active');
+    document.getElementById('btn-' + sectionId).classList.add('active');
+}
+document.getElementById('orderForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    let name = document.getElementById('custName').value;
+    let phone = document.getElementById('custPhone').value;
+    let email = document.getElementById('custEmail').value;
+    let txn = document.getElementById('txnId').value || 'Not Provided';
+    let message = `*🔥 NEW BOOK ORDER*%0A%0A*Customer:* ${name}%0A*WhatsApp:* ${phone}%0A*Email:* ${email}%0A*Txn ID:* ${txn}%0A%0A*Product:* HK Singh Coding Book%0A*Amount Paid:* ₹499%0A%0A✅ Verified - Send PDF`;
+
+    window.open(`https://wa.me/918863943615?text=${message}`, '_blank');
+    
+    alert('Success! Details sent to WhatsApp. You will receive PDF shortly.');
+    this.reset();
+});
+</script>
+</body>
+</html>
